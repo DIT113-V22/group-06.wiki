@@ -1,4 +1,4 @@
-# Requirements for Milestone "Interactive components added to GUI".
+# Requirements for Milestone "Interactive components added to GUI"
 **Functional Requirements:**
 * The system must allow the user to grab one or more code blocks and add them into the canvas.
 * The code block dragged from the menu shall not be deleted from the menu.
