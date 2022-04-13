@@ -24,6 +24,9 @@ Meetings on Tuesdays and Fridays (plus optional work meeting on Thursday)
 
 ***
 
+***
+
+
 
 # 2022-03-25 Meeting notes
 📆 : Date
@@ -68,6 +71,9 @@ Mar 25, 2022
 
 ***
 
+***
+
+
 # 2022-03-28 Meeting notes
 
 📆 : Date
@@ -100,6 +106,9 @@ Updated README.md
 
 ***
 
+***
+
+
 
 # 2022-03-29 Meeting notes
 ## :dart: Goals
@@ -128,3 +137,61 @@ Refine and add requirements for the milestones
 
 * We will use the GitHub PM tool
 * Decision on Milestones
+
+
+***
+
+***
+
+
+# 2022-03-31 Meeting notes
+
+## 🎯 : Goals
+* Write Stories for Print #1
+* Discuss Work Devision
+
+## :speaking_head: Discussion topics
+### 09:30 - Milestone Revision
+* Should we add a new Milestone to setup the Arduino? 
+* We will need to decide that as soon as we have more information on how much code runs on the micro controller and how much on our laptop
+* We will know that after the task for Wednesday
+
+### 10:30 - Stories for Sprint 1
+* View GitHub for the stories
+* Discussion about Left/right movement the car resulted in decision to add that as a story for sprint 2.
+
+### 11:40 - Work Division Sprint 1
+**Week 1:**
+
+Basic Obstacle Avoidance @Kwabena Asare Boström @Carlotta Hillger @Michael Larsson  
+Canvas, Selection menu and page Layout @Nia @Elisa Ahlbäck Norris @Óscar Reina Gustafsson 
+
+**Week 2:**
+
+Basic Car Movement  @Nia @Elisa Ahlbäck Norris @Óscar Reina Gustafsson 
+Code Blocks, Controls Buttons  @Kwabena Asare Boström @Carlotta Hillger @Michael Larsson  
+
+### 12:00 - Being late
+
+**Meetings:**
+
+* Meet 15 minutes before we actually start working
+* After those 15 minutes we start working even if not everyone is there
+* If there is no valid reason for being late then you have to buy fika for the team
+
+**Deadlines:**
+
+* We should all ask for help if we struggle to finish a task
+* We should all be available to help others if we have time
+* We should reflect on how much time something took so that we can make better time estimations for the next sprint.
+
+## :white_check_mark: Action items
+
+* Write User Stories as GitHub issues
+* Decide whether to add another Milestone
+
+## :arrow_heading_up: Decisions
+
+* Left/Right Movement in Sprint 2
+* Rules for being late to meetings
+* Rules for missing deadlines
