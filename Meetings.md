@@ -98,3 +98,33 @@ Updated README.md
 * Project Proposal
 
 
+***
+
+
+# 2022-03-29 Meeting notes
+## :dart: Goals
+* Our goals for this meeting
+* Create first version of the Work Breakdown Structure and User Stories
+* Create Milestones for GitHub
+* Decide on our Work Devision
+* Explore and setup GitHub Project Management tools
+
+## :speaking_head: Discussion topics
+**13:15 - GitHub PM tool**
+
+We will use the GitHub PM tool in combination with Confluence pages
+
+**13:30 - Create Milestones**
+
+* Milestones completed
+* Requirements need to be refined
+* View GitHub for more detail
+
+## :white_check_mark: Action items
+
+Refine and add requirements for the milestones
+
+## :arrow_heading_up: Decisions
+
+* We will use the GitHub PM tool
+* Decision on Milestones
