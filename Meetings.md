@@ -168,8 +168,8 @@ Canvas, Selection menu and page Layout @Nia @Elisa Ahlbäck Norris @Óscar Reina
 
 **Week 2:**
 
-Basic Car Movement  @Nia @Elisa Ahlbäck Norris @Óscar Reina Gustafsson 
-Code Blocks, Controls Buttons  @Kwabena Asare Boström @Carlotta Hillger @Michael Larsson  
+Basic Car Movement  @Nia @Elisa @Óscar
+Code Blocks, Controls Buttons  @Kwabena @Carlotta @Michael
 
 ### 12:00 - Being late
 
@@ -195,3 +195,83 @@ Code Blocks, Controls Buttons  @Kwabena Asare Boström @Carlotta Hillger @Michae
 * Left/Right Movement in Sprint 2
 * Rules for being late to meetings
 * Rules for missing deadlines
+
+
+***
+
+***
+
+### 2022-04-05 Meeting notes
+
+## :goal: Goals
+* Present progress since last meeting
+* Discuss work with GitHub
+* Discuss goals/concerns for this sprint
+* Discussion topics with the TA’s
+
+## :speaking_head: Discussion topics
+### Fika
+Fika from @Elisa and @Kwabena for being late
+
+### 13:30 - Recent Progress
+**GUI:**
+* Explored HTML and CSS
+* Research into Drag&Drop, etc.
+* First elements added to the GUI (view Attachments)
+**Car:**
+* Modified prewritten code
+* set speed to 50%
+* Setup serial port
+* two methods
+* Detect obstacles: Get the distance recorded from the ultrasound sensor in the front
+* Handle inputs:  stop (s), forward (f), left (l), right (r), backwards (b)
+
+### 14.00 - Work with GitHub
+
+* Branches are created from the issue
+* If you work on an issue you commit to that branch
+* We can have multiple branches for one issue, but they should be named so that others can understand their meaning.
+* If what you are working on does not fit any issue we should create one together
+* You should make commits often, so that we don’t have commits to multiple issues.
+
+### 14:40 - Goals/ Concerns for this sprint
+ 
+**Meetings: **
+* Oscar, Carlotta - easter weekend gone
+* Friday 14.4 no team meeting
+* Tuesday 12.4 online
+* Thursday 14.4 mandatory meeting
+* Nearly everyone doesn’t know when exactly they will be gone for easter
+* Friday 8.4 Elisa on Zoom
+
+**Code related:**
+
+Make code blocks so that drag and drop is easy to implement
+
+**Communication:**
+
+For meetings: book rooms (@Nia @Michael Larsson) and schedule zoom meetings (@Óscar Reina Gustafsson)
+Progress checkup in every meeting
+
+### 15:00 - Topics TA meeting
+ 
+* Present our idea
+* Revision of the milestones - Tipps, Suggestions, Clarification of the feedback
+* Issues for Milestone 1
+* GitHub
+* Are we allowed to commit to master? Could we have a branch for each sprint and after a review we merge that to master
+
+## :arrow_heading_up: Decisions
+
+* Work with GitHub
+* Easter
+* Room bookings 
+
+## :paperclip: Attachements
+
+<img width="1505" alt="Captura_de_Pantalla_2022-04-05_a_las_13 49 16" src="https://user-images.githubusercontent.com/78755376/163221299-04cd23e5-188b-48bd-bed8-5f3ee838dad8.png">
+
+Current Version of the static GUI
+
+
+
