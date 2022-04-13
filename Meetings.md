@@ -43,8 +43,7 @@ Mar 25, 2022
 | Summary of Brainstorming | <ul><li>https://docs.google.com/document/d/1St6_w1qz5ToijB8xl9oH1MxqvdC3eEGIpen9VrWYidU/edit?usp=sharing</li><li>Different age group or users might shift the focus away from the car</li><li>Letting the users/children write complete code themselves is probably really hard to implement</li><li>Focus on one age group - probably smaller children so the code snippets are smaller and easier to implement.</li><li>Get inspiration from Scratch - [Scratch](https://github.com/LLK) </li></ul> |
 | Scope of the project | view below or view [Milestones and Requirement specification](https://github.com/DIT113-V22/group-06/wiki/Milestone-and-Requirement-specification-summary) |
 | Presentation Slide |[Link to the slide](https://docs.google.com/presentation/d/1BueHKXWlOXKlfwSIx_Q8q3yFxOSNcUGhJR1BB0SD7I0/edit?usp=sharing) |
-| Item | Notes |
-| Item | Notes | 
+
 
 ### Scope of the project
 | Scope | Items |
