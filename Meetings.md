@@ -21,7 +21,9 @@ Mar 22, 2022
 
 Meetings on Tuesdays and Fridays (plus optional work meeting on Thursday)
 
+
 ***
+
 
 # 2022-03-25 Meeting notes
 📆 : Date
@@ -35,14 +37,6 @@ Mar 25, 2022
 * Think about what programming tools to use (e.g. javaFX, …)
 
 ## :speaking_head: Discussion topics
-Time
-Item
-Presenter
-Notes
-Time
-Item
-Presenter
-Notes
 
 | Item | Notes |
 | ----------- | ----------- |
@@ -71,4 +65,37 @@ Notes
 
 ## :arrow_heading_up: Decisions
 * Scope definition
+
+
+***
+
+# 2022-03-28 Meeting notes
+
+📆 : Date
+Mar 28, 2022
+## 🎯 : Goals
+* Finish Project Proposal
+* Decide on tools to use
+
+## :speaking_head: Discussion topics
+
+**Presentation**
+* Got approval from the teachers
+* We should think about what age group to target and make some research about it
+* Start with sequential code blocks and then maybe add loops and/or if statements
+ 
+**Project Proposal**
+
+Updated README.md
+
+**Tools**
+* JavaScript - to get inspiration from Scratch
+* HTML and CSS 
+* C++ and Arduino for the car
+
+## :arrow_heading_up: Decisions
+
+* Tools we will use
+* Project Proposal
+
 
