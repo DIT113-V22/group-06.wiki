@@ -1,6 +1,6 @@
 # Requirements for Milestone "Car Movement"
-### Functional Requirements
-1.The car must be able to move forward.
+**Functional Requirements**
+The car must be able to move forward.
 
 2.The car must be able to move backwards.
 
@@ -12,7 +12,7 @@
 
 6.Every movement must be performed after receiving an input (via serial)
 
-### Non-functional Requirements
+**Non-functional Requirements**
 1.The required input should have a clear connection to the movement e.g., “f” for a forward movement.
 
 
