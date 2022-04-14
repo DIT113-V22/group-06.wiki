@@ -1,4 +1,4 @@
-# Requirements for Milestone "Components connected to actions"
+# Requirements for Milestone "Read and execute blocks"
 **Non-functional Requirements:**
 * The system must allow the persistence of the code blocks in the canvas unless a change is done.
 
