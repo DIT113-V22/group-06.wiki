@@ -8,8 +8,8 @@ Our group is creating a learning platform to teach children code in a fun and in
 
 ### Content of this wiki
 * Description of the project idea and idea gathering
-* Requirement specification and Milestones
-* First draft of requirement gathering
+* Requirement specification for each milestone (Car Movement, Static version of the GUI, Read and execute code blocks, Send commands to the car, Interactive GUI components)
+* First draft of Requirement specification and Milestones
 * Meeting documentation
 
 ### How we create our documentation
