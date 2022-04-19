@@ -1,3 +1,72 @@
+# 2022-04-18 Meeting notes
+
+## 🎯 : Goals
+* Present our progress
+* Discuss alternatives for the code blocks
+* Discuss again which solution is better
+
+## :speaking_head: Discussion topics
+### 13:30 - Different approaches for the code blocks
+**Options:**
+
+1. Creation of the code blocks within JavaScript: Code blocks stored in a javascript object that becomes visible with a draw function and can be moved inside a canvas.
+2. Create the blocks within html, make them draggable and allow for them to be dropped within the canvas.
+
+**Arguments:**
+1. First idea
+> Pros: 
+> * We already know how to implement it
+> * We have an example video that does nearly the exact same thing
+> * We have a lot of control over how the blocks can look
+> * The blocks can be stored in a sorted array and therefore easily be executed in sequence
+> * Each blocks stores its position so we can easily determine whether a block is close to another and snap it into the right position
+
+> Cons:
+> * It does not look that pretty
+> * It is probably not very effective since we call the draw function very often
+> * The text is very blurry
+> * It looks very complicated and is not that easy to understand
+> * It would be hard to implement the attributes like number of steps
+> * We would have to change the way the html is build, since we can only move those blocks within a canvas
+
+2. Second idea
+> Pros: 
+> * It looks a lot prettier
+> * The dragging works smoother
+> * A lot is already implemented by setting the value draggable to true
+> * It is easier to understand and read
+> * We can easily implement a change of attributes in the code block (example number of steps)
+
+> Cons:
+> * We don't have an example that is close to what we are doing
+> * We don't have much control over the form of the buttons
+> * We don't know how to do the magnetism for this version yet
+> * We don't know how to execute the blocks in sequence yet and how we store them.
+> * We haven't researched yet how to delete the blocks
+
+
+**Decision:**
+
+We did not come to a decision in this meeting yet, we will therefore discuss it in our next meeting after we all have done some more research on it.
+
+
+### 14:00 - Next steps
+* Meeting tomorrow on campus (+Zoom for Nia and Kwabena) at 10:00
+* Until then understand both options
+* Research on option 2 (magnetism, execute them in order, forms, deletion)
+
+## :white_check_mark: Action items
+
+* Do research for option 2 (and option 1)
+
+## :arrow_heading_up: Decisions
+
+* No decision on code blocks
+* Meeting tomorrow at 10
+
+***
+
+***
 # 2022-04-08 Meeting notes
 
 ## 🎯 : Goals
