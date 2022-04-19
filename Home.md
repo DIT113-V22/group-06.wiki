@@ -8,10 +8,10 @@ Our group is creating a learning platform to teach children code in a fun and in
 
 ### Content of this wiki
 * Description of the project idea and idea gathering
-* Requirement specification
-* Milestones
+* Requirement specification and Milestones
+* First draft of requirement gathering
 * Meeting documentation
 
 ### How we create our documentation
-We create our documents on Confluence an editor where we can work really well together on documents and have useful templated at hand. Once documents are finished we add them to this wiki. However the documents can also be found on Confluence with this link: [Confluence](https://vroomcar.atlassian.net/l/c/4u1PfxPu)
+In the beginning of the project we created our documents on Confluence an editor where were able to work really well together on documents and had useful templates at hand. Once documents are finished we tried to add them to this wiki. However that did not work as planned, so we decided to create them here instead. The initial documents can be found on [Confluence](https://vroomcar.atlassian.net/l/c/4u1PfxPu).
 
