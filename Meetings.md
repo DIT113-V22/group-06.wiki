@@ -1,3 +1,46 @@
+# 2022-04-26 Meeting notes
+
+## 🎯 : Goals
+* Present our progress
+* Review drag and drop
+* Revisit and refactor our user stories
+* Install mqtt
+* Assign tasks for next week
+
+## :speaking_head: Discussion topics
+### 14:00 - Review drag and drop
+
+* Discovered how to allow the drag when hovering over a specific block
+* Add puzzle piece form with css
+* Add a trash can (to drag the blocks into and delete them) - should be in the control menu
+* Change the form a little bit (more space on top and on the sides)
+
+
+<img alt="Screenshot 2022-04-27 at 13 27 28" src="https://user-images.githubusercontent.com/78755376/165508405-a83944ec-7a77-44dc-bf0b-2b2efb47e28c.png" width="600" height="350">
+
+
+### 14:45 - Revisit user stories
+* Fixed inconsistency with drag and drop and magnetism
+* Write user stories for "Read and execute code blocks"
+* Add user story for block shape and deletion of code blocks
+
+### 15:30 - Discussion mqtt
+
+We discussed some ideas for the mqtt connection and explained to each other how the connection works. We also discussed how we can implement the "stop" button and how to make that stop button can interrupt the sequence. Since we need to do some more research on this we have not come to a decision yet.
+
+## :white_check_mark: Action items
+
+* Finish user stories
+
+## :arrow_heading_up: Decisions
+
+* Decision on some user stories
+* Design of delete feature
+
+
+***
+
+***
 # 2022-04-18 Meeting notes
 
 ## 🎯 : Goals
