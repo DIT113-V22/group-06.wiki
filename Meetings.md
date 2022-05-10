@@ -1,3 +1,47 @@
+# 2022-05-10 Meeting notes
+
+## 🎯 : Goals
+* Present our progress
+* Discuss how we send the information to the car (structure of message)
+* Revisit our requirements
+* Assign tasks
+
+## :speaking_head: Discussion topics
+### 14:00 - Discuss structure of the message sent to the car.
+
+* The JSON structure is not possible on the Arduino
+* In order to stop it instantly we will just send for example "f" 20 times for 20 steps
+* We will work on one branch for the issues of sending commands to the car (both sending and receiving it)
+* We also discussed what "turn x degrees right" means - That the car is 90° turned from the original position. It will probably have to move a little bit 
+
+
+### 14:30 - Revisit the requirements
+* Maybe we can make them a little more specific, now that we know more about the domain
+* Maybe we can add a priority to them
+* We will all take a look at them until the next meeting and bring some suggestions
+
+### 15:30 - Assign tasks (until Thursday 10:00)
+
+| Task | Assigned | Estimated time (left) |
+| ----------- | ----------- | ----------- |
+| Website mqtt connection | Kwabena | 30 minutes |
+| Reading mqtt input Arduino | Michael, Oscar, Kwabena | 1 hours |
+| Process mqtt input | Michael, Oscar, Kwabena | 2,5 hours |
+| Add code block shape | Nia, Elisa | 3 hours |
+| Update our documentation | Carlotta | 3 hours |
+
+
+## :arrow_heading_up: Decisions
+
+* Drop JSON idea
+* Turn x degrees right/left definition
+* Leaving possible for loops/ if statements as code blocks for the last sprint
+
+
+***
+
+***
+
 # 2022-04-26 Meeting notes
 
 ## 🎯 : Goals
