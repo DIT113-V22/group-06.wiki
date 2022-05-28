@@ -14,6 +14,7 @@
 * The car must perform the translated actions, by setting the correct speed and angle to the car. [(Issue 24](https://github.com/DIT113-V22/group-06/issues/24) and [Issue 49)](https://github.com/DIT113-V22/group-06/issues/49)
 * When the stop button is pressed no more messages should be received by the car. [(Issue 39)](https://github.com/DIT113-V22/group-06/issues/39)
 * When the sensors detect an obstacle the speed and angle of the car should be set to 0 and the user should receive a message on the screen asking to move the car to a position without obstacles. [(Issue 50)](https://github.com/DIT113-V22/group-06/issues/50)
+* All the requirements mentioned above should also apply for the code blocks added later. [(Issue 48)](https://github.com/DIT113-V22/group-06/issues/48)
 
 **Non-Functional Requirements:**
 * The topics should have a clear name fitting to the action they represent. [(Issue 23](https://github.com/DIT113-V22/group-06/issues/23) and [Issue 24)](https://github.com/DIT113-V22/group-06/issues/24)
